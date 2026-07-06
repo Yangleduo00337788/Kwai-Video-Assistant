@@ -1,10 +1,16 @@
+<div align = "center">
+
 # 快手视频助手
+  
+
 
 ![版本](https://img.shields.io/badge/版本-v1.0.0-blue)
 ![Python](https://img.shields.io/badge/Python-3.11%2B-31a8ff)
 ![Flet](https://img.shields.io/badge/Flet-0.85.0%2B-7b61ff)
 ![平台](https://img.shields.io/badge/平台-Windows-1f883d)
 ![状态](https://img.shields.io/badge/状态-开发中-orange)
+
+</div>
 
 ## 1. 项目简介
 
@@ -35,25 +41,8 @@
 
 ### 3.1 截图展示位
 
-为便于后续在 `Gitee` 或其他代码托管平台展示项目效果，README 预留真实运行截图位置。
+![快手视频助手真机截图] <img width="1424" height="951" alt="image" src="https://github.com/user-attachments/assets/6c30fe21-4325-4fd9-9d10-2bd0acc5be8c" />
 
-建议截图文件放置路径：
-
-```text
-assets/screenshots/kuaishou-gui-main.png
-```
-
-推荐截图要求：
-
-- 使用应用真实运行界面截图，不使用示意图
-- 分辨率建议不低于 `1440 x 990`
-- 保留完整窗口内容，便于展示搜索区、侧边栏和播放器区域
-
-截图引用模板如下，补充真实截图后可直接生效：
-
-```markdown
-![快手视频助手真机截图](assets/screenshots/kuaishou-gui-main.png)
-```
 
 ## 4. 核心功能
 
