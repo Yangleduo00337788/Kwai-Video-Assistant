@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Local auth state
+cookies.json
+
+# Local IDE and debug artifacts
+.idea/
+.playwright-mcp/
+.dbg/
+stdout.txt
+stderr.txt
